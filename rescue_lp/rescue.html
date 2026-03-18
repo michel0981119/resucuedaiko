@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運転代行 酔っぱらいレスQ | 沖縄南部の運転代行</title>
+    <style>
+        :root {
+            --primary-orange: #FF8C00;
+            --accent-blue: #00FFFF;
+            --bg-black: #121212;
+            --card-bg: #1E1E1E;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif;
+            background-color: var(--bg-black);
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* Hero Section - 画像を採用 */
+        .hero {
+            background-image: 
+                /* 文字を読みやすくするための黒グラデーション */
+                linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 40%, rgba(0,0,0,0.9) 100%),
+                /* 作成した画像のURL */
+                url('image_30.png'); 
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: cover;
+            height: 90vh; /* スマホ画面のほぼ全体に表示 */
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end; /* 文字を画像の下部に配置 */
+            align-items: center;
+            text-align: center;
+            padding: 0 20px 80px; /* 下部に余白を作る */
+            box-sizing: border-box;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            color: var(--primary-orange);
+            margin: 5px 0;
+            text-shadow: 0 0 15px rgba(255,140,0,0.8); /* ネオン感 */
+            font-weight: 900;
+        }
+
+        .hero p { 
+            font-size: 1.2rem; 
+            font-weight: bold; 
+            margin: 0;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+
+        .certification {
+            background: rgba(0,0,0,0.5);
+            padding: 2px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* Floating Phone Button */
+        .tel-fixed {
+            position: fixed;
+            bottom: 20px;
+            left: 5%;
+            right: 5%;
+            background-color: var(--primary-orange);
+            color: white;
+            text-align: center;
+            padding: 18px;
+            border-radius: 50px;
+            font-size: 1.6rem;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 5px 25px rgba(255,140,0,0.6);
+            z-index: 1000;
+        }
+
+        /* Content Sections */
+        .section { padding: 50px 20px; max-width: 600px; margin: 0 auto; }
+
+        .price-box {
+            background-color: var(--card-bg);
+            border: 3px solid var(--primary-orange);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .price-main { font-size: 3.5rem; color: var(--primary-orange); font-weight: 900; line-height: 1; }
+
+        .feature-box {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #333;
+        }
+
+        h2 { border-bottom: 2px solid var(--primary-orange); padding-bottom: 5px; font-size: 1.5rem; }
+
+        footer { text-align: center; padding: 40px 20px 140px; color: #666; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <p>沖縄南部の夜、安全にお届け！</p>
+        <h1>酔っぱらいレスQ</h1>
+        <p style="color: var(--accent-blue);">短距離でもOK!! 代行保険完備!!</p>
+        <div class="certification">
+            沖縄県公安委員会認定：第1846号
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 style="text-align:center; display:block;">明朗会計・1kmから歓迎</h2>
+        <div class="price-box">
+            <p style="margin-bottom:5px;">基本料金（1kmまで）</p>
+            <div class="price-main">1,600円</div>
+            <p style="font-size:1.4rem;">以後 1kmごとに <span style="color:var(--primary-orange);">+200円</span></p>
+        </div>
+        <p style="text-align: center; font-size: 0.9rem; color: #aaa;">
+            「近いけど頼めるかな？」そんな時は迷わずお電話ください！<br>
+            短距離利用こそ、私たちの出番です。
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>酔っぱらいレスQが選ばれる理由</h2>
+        
+        <div class="feature-box">
+            <strong>🚀 迅速な対応を心がけます！</strong><br>
+            地元南部エリアを中心に、フットワーク軽く活動中。お電話をいただいてから、できる限りスピーディーにお迎えにあがります。
+        </div>
+
+        <div class="feature-box">
+            <strong>🛡️ 安心の丁寧運転</strong><br>
+            大切なお車をプロが優しく運転。急加速・急ブレーキを控え、同乗されるお客様にも快適な時間を提供します。
+        </div>
+
+        <div class="feature-box">
+            <strong>✨ 清潔・丁寧な接客</strong><br>
+            身だしなみを整え、丁寧な挨拶でお迎えします。「頼んでよかった」と思っていただけるサービスをお約束します。
+        </div>
+    </section>
+
+    <section class="section" style="text-align: center;">
+        <p>【営業時間】19:30 〜 翌1:00</p>
+        <p>【対応エリア】八重瀬町・糸満市・南城市周辺</p>
+    </section>
+
+    <footer>
+        &copy; 2026 酔っぱらいレスQ<br>
+        沖縄県公安委員会認定：第1846号
+    </footer>
+
+    <a href="tel:08022146845" class="tel-fixed">
+        📞 今すぐ電話で確認！
+    </a>
+
+</body>
+</html>
